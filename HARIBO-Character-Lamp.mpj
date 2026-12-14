@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Project>
+	<Name>HARIBO-Character-Lamp</Name>
+	<Path>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp</Path>
+	<Chip>XC8P8508</Chip>
+	<FilterIndex>2</FilterIndex>
+	<FontSize>19</FontSize>
+	<Previous_Instruction_Set>0</Previous_Instruction_Set>
+	<FileList>
+		<File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\HARIBO-Character-Lamp.c</File>
+	</FileList>
+	<H_FileList>
+		<H_File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\ProjectConfig.h</H_File>
+		<H_File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\HardwarePinMap.h</H_File>
+		<H_File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\XC8P8508.h</H_File>
+		<H_File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\XJ_8508Define.h</H_File>
+	</H_FileList>
+	<List_FileList>
+		<List_File>E:\1.workspace\28.矽杰微\06-哈瑞宝公仔灯\03-source\HARIBO-Character-Lamp\HARIBO-Character-Lamp.lst</List_File>
+	</List_FileList>
+	<Options>
+		<OPTIONVALUE0>1FF8</OPTIONVALUE0>
+		<OPTIONVALUE1>3F77</OPTIONVALUE1>
+		<OPTIONVALUE2>1CFF</OPTIONVALUE2>
+		<OPTIONVALUE3>3EFF</OPTIONVALUE3>
+		<OPTIONVALUE4>3FFF</OPTIONVALUE4>
+		<OPTIONVALUE5>3FFF</OPTIONVALUE5>
+		<OPTIONVALUE6>3FFC</OPTIONVALUE6>
+		<OPTIONVALUE7>FFFF</OPTIONVALUE7>
+	</Options>
+</Project>
