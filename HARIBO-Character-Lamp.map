@@ -1,5 +1,5 @@
 sllink-0.13.6 alpha
-Map File - Created 12-14-2026  20:48:46
+Map File - Created 12-16-2026  14:49:43
  
                                  Section Info
                   Section       Type    Address   Location Size(Bytes)
@@ -8,21 +8,21 @@ Map File - Created 12-14-2026  20:48:46
 S_HARIBO_CHARACTER_LAMP__file_flash_start    UNKNOWN   0x000001    program   0x00000a
                    .org_8    UNKNOWN   0x000008    program   0x00001e
 S_HARIBO_CHARACTER_LAMP__file_task_1ms    UNKNOWN   0x000017    program   0x0000da
-S_HARIBO_CHARACTER_LAMP__file_output    UNKNOWN   0x000084    program   0x000098
-S_HARIBO_CHARACTER_LAMP__file_init    UNKNOWN   0x0000d0    program   0x000096
-S_HARIBO_CHARACTER_LAMP__file_rgb_color    UNKNOWN   0x00011b    program   0x000094
-S_HARIBO_CHARACTER_LAMP__file_shutdown    UNKNOWN   0x000165    program   0x000088
-S_HARIBO_CHARACTER_LAMP__file_task_100ms    UNKNOWN   0x0001a9    program   0x000082
-S_HARIBO_CHARACTER_LAMP__file_rgb_out    UNKNOWN   0x0001ea    program   0x00006c
-S_HARIBO_CHARACTER_LAMP__file_sound_step    UNKNOWN   0x000220    program   0x000050
-S_HARIBO_CHARACTER_LAMP__file_flash_task    UNKNOWN   0x000248    program   0x00004a
-S_HARIBO_CHARACTER_LAMP__file_power_on    UNKNOWN   0x00026d    program   0x000040
-S_HARIBO_CHARACTER_LAMP__main    UNKNOWN   0x00028d    program   0x00003e
-S_HARIBO_CHARACTER_LAMP__file_key_step    UNKNOWN   0x0002ac    program   0x00003e
-S_HARIBO_CHARACTER_LAMP__file_white_duty    UNKNOWN   0x0002cb    program   0x000032
-S_HARIBO_CHARACTER_LAMP__file_wait_100ms    UNKNOWN   0x0002e4    program   0x000028
-S_HARIBO_CHARACTER_LAMP__file_timer_toggle    UNKNOWN   0x0002f8    program   0x000026
-S_HARIBO_CHARACTER_LAMP__file_all_off    UNKNOWN   0x00030b    program   0x000014
+S_HARIBO_CHARACTER_LAMP__file_init    UNKNOWN   0x000084    program   0x0000aa
+S_HARIBO_CHARACTER_LAMP__file_output    UNKNOWN   0x0000d9    program   0x000098
+S_HARIBO_CHARACTER_LAMP__file_rgb_color    UNKNOWN   0x000125    program   0x000094
+S_HARIBO_CHARACTER_LAMP__file_task_100ms    UNKNOWN   0x00016f    program   0x00008a
+S_HARIBO_CHARACTER_LAMP__file_shutdown    UNKNOWN   0x0001b4    program   0x000082
+S_HARIBO_CHARACTER_LAMP__file_rgb_out    UNKNOWN   0x0001f5    program   0x00006c
+S_HARIBO_CHARACTER_LAMP__file_sound_step    UNKNOWN   0x00022b    program   0x000050
+S_HARIBO_CHARACTER_LAMP__file_flash_task    UNKNOWN   0x000253    program   0x00004a
+S_HARIBO_CHARACTER_LAMP__file_white_duty    UNKNOWN   0x000278    program   0x000042
+S_HARIBO_CHARACTER_LAMP__file_power_on    UNKNOWN   0x000299    program   0x000040
+S_HARIBO_CHARACTER_LAMP__main    UNKNOWN   0x0002b9    program   0x00003e
+S_HARIBO_CHARACTER_LAMP__file_key_step    UNKNOWN   0x0002d8    program   0x00003e
+S_HARIBO_CHARACTER_LAMP__file_wait_100ms    UNKNOWN   0x0002f7    program   0x000028
+S_HARIBO_CHARACTER_LAMP__file_timer_toggle    UNKNOWN   0x00030b    program   0x000026
+S_HARIBO_CHARACTER_LAMP__file_all_off    UNKNOWN   0x00031e    program   0x000014
         UD_abs_xc8p8508_0    romdata   00000000       data   0x000001
         UD_abs_xc8p8508_1    romdata   0x000001       data   0x000001
         UD_abs_xc8p8508_2    romdata   0x000002       data   0x000001
@@ -80,25 +80,25 @@ UD_HARIBO_CHARACTER_LAMP_20    romdata   0x000033       data   0x000001
                            ---------   ---------
                             00000000    00000000
                             0x000008    0x000016
-                            0x00028d    0x0002ab
-                            0x0000d0    0x00011a
-                            0x00026d    0x00028c
-                            0x000165    0x0001a8
-                            0x0002e4    0x0002f7
-                            0x0001a9    0x0001e9
+                            0x0002b9    0x0002d7
+                            0x000084    0x0000d8
+                            0x000299    0x0002b8
+                            0x0001b4    0x0001f4
+                            0x0002f7    0x00030a
+                            0x00016f    0x0001b3
                             0x000017    0x000083
-                            0x000248    0x00026c
+                            0x000253    0x000277
                             0x000001    0x000005
-                            0x0002f8    0x00030a
-                            0x000220    0x000247
-                            0x0002ac    0x0002ca
-                            0x000084    0x0000cf
-                            0x00030b    0x000314
-                            0x00011b    0x000164
-                            0x0001ea    0x00021f
-                            0x0002cb    0x0002e3
+                            0x00030b    0x00031d
+                            0x00022b    0x000252
+                            0x0002d8    0x0002f6
+                            0x0000d9    0x000124
+                            0x00031e    0x000327
+                            0x000125    0x00016e
+                            0x0001f5    0x00022a
+                            0x000278    0x000298
  
-                            787 program addresses used
+                            806 program addresses used
  
                               Symbols
                      Name    Address   Location    Storage File
@@ -140,33 +140,32 @@ UD_HARIBO_CHARACTER_LAMP_20    romdata   0x000033       data   0x000001
                   r0x101A   0x000016       data     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
          __sdcc_interrupt   0x000003    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                  _int_isr   0x000003    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00521_DS_   0x000013    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00508_DS_   0x000013    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
          END_OF_INTERRUPT   0x000016    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-                    _main   0x00028d    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00530_DS_   0x00029c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00532_DS_   0x0002a3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _file_init   0x0000d0    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-           _file_power_on   0x00026d    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00514_DS_   0x000282    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00515_DS_   0x000284    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-           _file_shutdown   0x000165    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00489_DS_   0x000167    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00487_DS_   0x00017c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00482_DS_   0x000187    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00507_DS_   0x0001a6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00491_DS_   0x0001a8    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-         _file_wait_100ms   0x0002e4    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00472_DS_   0x0002e5    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00469_DS_   0x0002ec    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00475_DS_   0x0002f7    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-         _file_task_100ms   0x0001a9    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00462_DS_   0x0001c1    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00409_DS_   0x0001c2    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00419_DS_   0x0001d2    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00412_DS_   0x0001d9    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00414_DS_   0x0001e6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00415_DS_   0x0001e8    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00425_DS_   0x0001e9    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+                    _main   0x0002b9    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00517_DS_   0x0002c8    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00519_DS_   0x0002cf    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _file_init   0x000084    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+           _file_power_on   0x000299    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00501_DS_   0x0002ae    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00502_DS_   0x0002b0    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+           _file_shutdown   0x0001b4    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00492_DS_   0x0001b6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00490_DS_   0x0001cb    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00486_DS_   0x0001d6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00494_DS_   0x0001f4    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+         _file_wait_100ms   0x0002f7    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00476_DS_   0x0002f8    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00473_DS_   0x0002ff    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00479_DS_   0x00030a    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+         _file_task_100ms   0x00016f    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00466_DS_   0x000187    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00410_DS_   0x00018c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00420_DS_   0x00019c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00413_DS_   0x0001a3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00415_DS_   0x0001b0    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00416_DS_   0x0001b2    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00426_DS_   0x0001b3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
            _file_task_1ms   0x000017    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                _00339_DS_   0x00001b    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                _00340_DS_   0x00001d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
@@ -186,64 +185,64 @@ UD_HARIBO_CHARACTER_LAMP_20    romdata   0x000033       data   0x000001
                _00332_DS_   0x00007a    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                _00333_DS_   0x00007b    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                _00337_DS_   0x000083    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-         _file_flash_task   0x000248    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00284_DS_   0x00024d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00290_DS_   0x000257    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00291_DS_   0x00025c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00295_DS_   0x000263    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00296_DS_   0x00026b    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00297_DS_   0x00026c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+         _file_flash_task   0x000253    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00284_DS_   0x000258    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00290_DS_   0x000262    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00291_DS_   0x000267    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00295_DS_   0x00026e    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00296_DS_   0x000276    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00297_DS_   0x000277    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
         _file_flash_start   0x000001    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-       _file_timer_toggle   0x0002f8    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00273_DS_   0x000300    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00274_DS_   0x000309    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-         _file_sound_step   0x000220    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00253_DS_   0x00022b    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00266_DS_   0x00022e    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00263_DS_   0x000239    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00260_DS_   0x000244    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00267_DS_   0x000246    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-           _file_key_step   0x0002ac    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00231_DS_   0x0002b2    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00228_DS_   0x0002ba    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00247_DS_   0x0002c3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00224_DS_   0x0002c7    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00232_DS_   0x0002c9    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-             _file_output   0x000084    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00170_DS_   0x00008f    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00171_DS_   0x000091    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00183_DS_   0x000098    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00217_DS_   0x0000a5    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00178_DS_   0x0000ae    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00218_DS_   0x0000bb    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00173_DS_   0x0000c0    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00184_DS_   0x0000c8    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00186_DS_   0x0000ce    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00188_DS_   0x0000cf    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-            _file_all_off   0x00030b    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-          _file_rgb_color   0x00011b    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00158_DS_   0x000127    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00155_DS_   0x000132    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00152_DS_   0x00013d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00149_DS_   0x000148    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00146_DS_   0x000153    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00143_DS_   0x00015e    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00160_DS_   0x000164    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-            _file_rgb_out   0x0001ea    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00123_DS_   0x0001f6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00120_DS_   0x0001fd    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00124_DS_   0x0001ff    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00129_DS_   0x000206    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00126_DS_   0x00020d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00130_DS_   0x00020f    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00135_DS_   0x000216    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00132_DS_   0x00021d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00137_DS_   0x00021f    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-         _file_white_duty   0x0002cb    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00112_DS_   0x0002d3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00109_DS_   0x0002da    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00106_DS_   0x0002e1    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
-               _00114_DS_   0x0002e3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+       _file_timer_toggle   0x00030b    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00273_DS_   0x000313    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00274_DS_   0x00031c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+         _file_sound_step   0x00022b    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00253_DS_   0x000236    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00266_DS_   0x000239    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00263_DS_   0x000244    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00260_DS_   0x00024f    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00267_DS_   0x000251    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+           _file_key_step   0x0002d8    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00231_DS_   0x0002de    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00228_DS_   0x0002e6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00247_DS_   0x0002ef    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00224_DS_   0x0002f3    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00232_DS_   0x0002f5    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+             _file_output   0x0000d9    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00170_DS_   0x0000e4    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00171_DS_   0x0000e6    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00183_DS_   0x0000ed    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00217_DS_   0x0000fa    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00178_DS_   0x000103    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00218_DS_   0x000110    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00173_DS_   0x000115    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00184_DS_   0x00011d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00186_DS_   0x000123    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00188_DS_   0x000124    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+            _file_all_off   0x00031e    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+          _file_rgb_color   0x000125    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00158_DS_   0x000131    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00155_DS_   0x00013c    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00152_DS_   0x000147    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00149_DS_   0x000152    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00146_DS_   0x00015d    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00143_DS_   0x000168    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00160_DS_   0x00016e    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+            _file_rgb_out   0x0001f5    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00123_DS_   0x000201    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00120_DS_   0x000208    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00124_DS_   0x00020a    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00129_DS_   0x000211    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00126_DS_   0x000218    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00130_DS_   0x00021a    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00135_DS_   0x000221    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00132_DS_   0x000228    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00137_DS_   0x00022a    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+         _file_white_duty   0x000278    program     extern E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00112_DS_   0x000282    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00109_DS_   0x00028b    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00106_DS_   0x000294    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
+               _00114_DS_   0x000298    program     static E:\1.workspace\28.Îù½ÜÎ¢\06-¹þÈð±¦¹«×ÐµÆ\03-source\HARIBO-Character-Lamp\obj\HARIBO-CHARACTER-LAMP.asm
                  _IARbits   00000000       data     extern xc8p8508.asm
                      _IAR   00000000       data     extern xc8p8508.asm
                  _TCCbits   0x000001       data     extern xc8p8508.asm
