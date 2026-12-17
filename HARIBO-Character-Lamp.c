@@ -911,15 +911,15 @@ void file_init(void)
        不会因为先后写 PWM3CON/PWM4CON 产生相位差，避免 P66/P67 并脚出现对顶电流 */
     CPUCON = 0x40;                      /* bit6 TxEN=1：同时启动 T0~T4 */
 
-    /* 等约 1ms（10 个 PWM 周期），保证每个通道已经发生周期溢出：
+    /* 等约 0.8ms（200 x 4us，约 8 个 PWM 周期），保证每个通道已经发生周期溢出：
        计数器清零、输出置高、PRDCH/PDCL 的 101 锁存进 PDC/Tx 比较寄存器。
+       这里不能等 TCIF：此时 EI 未开、IMR 里 TCC 中断也还没使能，TCIF 可能根本不
+       置位，会死等在 while 里（0.0.18 上电没反应的原因），所以直接读 TCC 计数值。
        等待期间 EI 未开、PWM 输出未使能，引脚仍由 PORT6/P6CR 保持高电平灭灯。 */
-    TCC = 6;
-    ISR = 0xFE;                         /* 清 TCIF */
-    while (TCIF == 0)
+    TCC = 0;
+    while (TCC < 200)
     {
     }
-    ISR = 0xFE;                         /* 清等待期间置起的 TCIF */
 
     /* PDC/Tx 已经是 101（大于周期 100，输出恒高），此时再把 5 路 PWM 输出接到引脚 */
     PWM0CON = 0x28;
