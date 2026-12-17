@@ -862,7 +862,8 @@ void file_init(void)
     PIN_MIC_POWER = 1;
 
     /*---------------- RGB 硬件 PWM：PWM0 -> P62(红)，PWM1 -> P61(绿)，PWM2 -> P60(蓝)
-      共阳灌电流，先把占空比写成 101（输出恒高 = 灭）再使能，避免上电闪一下 -------------*/
+      共阳灌电流，先把占空比写成 101（输出恒高 = 灭）；此时 PWM 输出先不使能，
+      定时器跑过一个周期、PDC 锁存 101 后再把 PWM 输出接到引脚，避免上电闪灯 -------------*/
     IOCP_W(PRDCH0, 0x00);
     IOCP_W(PRDL0, 100);
     IOCP_W(PDCL0, 101);
@@ -875,14 +876,16 @@ void file_init(void)
     IOCP_W(PRDL2, 100);
     IOCP_W(PDCL2, 101);
 
-    /*---------------- PWM0~PWM4 控制字统一 0x28（手册 P20~P24）：
-      bit7 TxEN=0：先不单独启动，等 5 路配置完用 CPUCON.TxEN 一次同时启动；
-      bit6 IPWMEN=0：单端输出，不用互补；
-      bit5 PWMEN=1：输出使能；bit4 PWMxCKS=0：时钟选 Fcpu=2MHz；
-      bit3 PTEN=1、PSR<2:0>=000：1:2 预分频 -> 1MHz，PRD=100 时为 10kHz -------------*/
-    PWM0CON = 0x28;
-    PWM1CON = 0x28;
-    PWM2CON = 0x28;
+    /*---------------- PWM0~PWM4 控制字（手册 P20~P24）：
+      复位后 PDC 比较寄存器为 0，若直接置 PWMEN=1 并启动定时器，第一周期
+      计数器=PDC=0 会把输出拉低（共阳 LED 点亮），直到第一次周期溢出才锁存
+      PDCL=101 并置高，上电瞬间所有灯都会轻微闪一下（电池接触抖动会闪几下）。
+      所以先只写 0x08（bit3 PTEN=1、PSR=000 -> 1:2 预分频；bit5 PWMEN=0 不输出），
+      等 5 路定时器同时启动并跑过至少一个周期后再写 0x28 打开 PWM 输出：
+      bit7 TxEN=0、bit6 IPWMEN=0 单端、bit5 PWMEN=1、bit4 PWMxCKS=0 时钟 Fcpu=2MHz -------------*/
+    PWM0CON = 0x08;
+    PWM1CON = 0x08;
+    PWM2CON = 0x08;
 
     /*---------------- 白光硬件 PWM：P66(PWM3) + P67(PWM4) 两脚并联驱动六颗白光 ----------------
       硬件上 P66 和 P67 是并联到同一个白光节点的，两脚必须同相、同占空比输出：
@@ -899,14 +902,31 @@ void file_init(void)
     IOCP_W(PRDL4, 100);
     IOCP_W(PDCL4, 101);
 
-    PWM3CON = 0x28;                     /* P66/PWM3，bit7=0 先不启动，bit6=0 单端 */
-    PWM4CON = 0x28;                     /* P67/PWM4，bit7=0 先不启动，bit6=0 单端 */
+    PWM3CON = 0x08;                     /* P66/PWM3，先不输出，等 PDC 锁存 101 后再使能 */
+    PWM4CON = 0x08;                     /* P67/PWM4，先不输出，等 PDC 锁存 101 后再使能 */
 
     /* 手册 P19：CPUCON.bit6 TxEN=1 同时打开 T0~T4 定时器使能（即使各 TxEN 位为 0）。
        5 路 PWM 都是 Fcpu/2、周期 100，此前都没启动（计数器为 0），
        这里一次写 CPUCON=0x40 让 5 路从同一个时钟沿开始计数，PWM3/PWM4 严格同相，
        不会因为先后写 PWM3CON/PWM4CON 产生相位差，避免 P66/P67 并脚出现对顶电流 */
     CPUCON = 0x40;                      /* bit6 TxEN=1：同时启动 T0~T4 */
+
+    /* 等约 1ms（10 个 PWM 周期），保证每个通道已经发生周期溢出：
+       计数器清零、输出置高、PRDCH/PDCL 的 101 锁存进 PDC/Tx 比较寄存器。
+       等待期间 EI 未开、PWM 输出未使能，引脚仍由 PORT6/P6CR 保持高电平灭灯。 */
+    TCC = 6;
+    ISR = 0xFE;                         /* 清 TCIF */
+    while (TCIF == 0)
+    {
+    }
+    ISR = 0xFE;                         /* 清等待期间置起的 TCIF */
+
+    /* PDC/Tx 已经是 101（大于周期 100，输出恒高），此时再把 5 路 PWM 输出接到引脚 */
+    PWM0CON = 0x28;
+    PWM1CON = 0x28;
+    PWM2CON = 0x28;
+    PWM3CON = 0x28;
+    PWM4CON = 0x28;
 
     /*---------------- 低压检测：LVD 选 VDD，2.9V，只读 VDET 不进中断 ----------------*/
     LVDCON = LVDCON_INIT;
